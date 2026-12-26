@@ -54,6 +54,15 @@ export default function Contact() {
       )}
 
       <form className="contact-form" onSubmit={handleSubmit}>
+        {/* Honeypot: hidden from visitors, bots may fill it in */}
+        <input
+          type="text"
+          name="_gotcha"
+          style={{ display: "none" }}
+          tabIndex={-1}
+          autoComplete="off"
+        />
+
         <label>
           Your name
           <input
